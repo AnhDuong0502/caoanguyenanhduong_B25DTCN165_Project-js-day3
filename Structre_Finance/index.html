@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Structure-finance</title>
+    <link rel="stylesheet" href="./css/index.css">
+</head>
+<body>
+    <header>
+        <div class="outside">
+            <p>📒 Tài Chính Cá Nhân K25_Rikkei</p>
+            <div class="inside">
+                
+                <select id="user-menu">
+                    <option value="">Tài khoản</option>
+                    <option value="logout">Đăng xuất</option>
+                </select>
+            </div>
+        </div>
+    </header>
+    <div class="container">
+        <div class="top">
+        <div class="inside-top">
+            <h2>🎯 Kiểm soát chi tiêu thông minh</h2>
+            <p>Theo dõi ngân sách và thu chi hằng tháng dễ dàng</p>
+        </div>
+        </div>
+        <div class="mid">
+            <h1>📊 Quản Lý Tài Chính Cá Nhân</h1>
+             <div class="balance-box">
+                 <p class="label">Số tiền còn lại</p>
+                <h2 class="amount">0 VND</h2>
+            </div>
+            <div class="card card-top card-top-one">
+                <label for="date">📅 Chọn tháng</label>
+                <input type="month" id="date" >
+            </div>
+           
+            <div class="card card-top card-top-two">
+                <form action="">
+                    <label for="budget">💰 Ngân sách tháng : </label>
+                    <input type="number" placeholder="VD: 5000000">
+                    <button type="submit">Lưu</button>
+                </form>
+            </div>
+    <div class="information">
+        <div class="change-information">
+            <form action="">
+                <label for="name">name *</label>
+                <input type="text" id="name" placeholder="name">
+                <label for="phone">phone *</label>
+                <input type="tel" id="phone" placeholder="phone">
+                <button type="submit" id="open-modal">change information</button>
+            </form>
+        </div>
+        <div class="change-password">
+                <label for="email">email *</label>
+                <input type="text" id="email" placeholder="name">
+                <label for="gender">Gender *</label>
+                <input type="tel" id="gender" placeholder="gender">
+                <button type="submit">change password</button>
+        </div>
+    </div>
+    <!-- <div class="modal" id="modal">
+    <div class="modal-content">
+        <span class="close" id="close-modal">&times;</span>
+
+        <h3>Change Information</h3>
+
+        <form>
+            <input type="text" placeholder="Name">
+            <input type="email" placeholder="Email">
+            <input type="text" placeholder="Phone">
+
+            <select>
+                <option>Male</option>
+                <option>Female</option>
+            </select>
+
+            <div class="modal-actions">
+                <button type="button" id="cancel">Cancel</button>
+                <button type="submit">Save</button>
+            </div>
+        </form>
+    </div> -->
+<!-- </div> -->
+        <div class="sidebar">
+            <div class="menu-item active">
+                <img src="./asset/Vector (5).png" alt="">
+                <a target="_blank" href="./index.html">Information</a>
+            </div>
+            <div class="menu-item ">
+                <img src="./asset/Vector (4).png" alt="">
+                <a target="_blank" href="./index2.html">Category</a>
+            </div>
+            <div class="menu-item ">
+                <img src="./asset/Vector (3).png" alt="">
+                <a target="_blank" href="./index3.html">History</a>
+            </div>
+        </div>
+    </div>
+    <div class="modal-logout" id="logout-modal">
+    <div class="modal-content">
+        <h3>Bạn có chắc muốn đăng xuất?</h3>
+        <div class="modal-actions">
+            <button id="cancel-logout">Hủy</button>
+            <button id="confirm-logout">Đăng xuất</button>
+        </div>
+    </div>
+</div>
+</body>
+<script src="./js/index.js"></script>
+</html>  
